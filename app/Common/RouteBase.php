@@ -7,7 +7,6 @@
 
 namespace ContentRestriction\Common;
 
-use ContentRestriction\Utils\Config;
 use Templatiq\Utils\Response;
 use WP_Error;
 use WP_REST_Request;
@@ -27,10 +26,6 @@ abstract class RouteBase {
 		$this->request = $request;
 
 		if ( current_user_can( 'manage_options' ) ) {
-			return true;
-		}
-
-		if ( 'development' === Config::get( 'environment' ) ) {
 			return true;
 		}
 

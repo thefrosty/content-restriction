@@ -3,7 +3,7 @@
 defined( 'ABSPATH' ) || exit;
 
 return [
-	'version'     => '1.4.0',
+	'version'     => '1.4.1',
 	'min_php'     => '7.4',
 	'db_version'  => '1.0.0',
 	'menu_slug'   => 'content-restriction',

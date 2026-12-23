@@ -4,7 +4,7 @@ Tags: content restriction, restrict access, user permissions, conditional conten
 Requires at least: 5.6
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -118,6 +118,11 @@ We monitor the [support forum](https://wordpress.org/support/plugin/content-rest
 ---
 
 == 🧾 Changelog ==
+
+= 1.4.1 – Dec 23, 2026 =
+* Security: The REST API always requires an administrator
+* Fix: Reading a rule through the REST API
+* Fix: Replace Module warning when a rule doesn't set every text
 
 = 1.4.0 – May 16, 2024 =
 * New: Shortcode Module

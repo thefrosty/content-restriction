@@ -55,7 +55,7 @@ class RuleController {
 		}
 
 		return Response::success(
-			( new RuleRepository() )->read(
+			( new RuleRepository() )->get(
 				$id
 			)
 		);

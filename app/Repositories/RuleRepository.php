@@ -32,11 +32,11 @@ class RuleRepository {
 		try {
 			return ( new RuleModel() )->create( $dto );
 		} catch ( \Throwable $th ) {
-			return 0;
+			return '0';
 		}
 	}
 
-	public function update( string $id, array $data ): string {
+	public function update( string $id, array $data ): bool {
 		$dto = ( new RuleUpdateDTO )
 			->set_id( $id )
 			->set_title( sanitize_text_field( $data['title'] ) )

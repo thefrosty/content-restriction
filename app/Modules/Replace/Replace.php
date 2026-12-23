@@ -67,10 +67,12 @@ class Replace extends \ContentRestriction\Common\RestrictViewBase {
 			case 'content_restriction_the_content':
 				$type = 'content';
 				break;
+			default:
+				return (string) $content;
 		}
 
 		$this->post_id = get_the_ID() ?: 0;
-		$override      = (string) $this->options[$type] ?? '';
+		$override      = (string) ( $this->options[$type] ?? '' );
 
 		return ! empty( $override ) ? $this->add_protection( $content, $override ) : $content;
 	}
